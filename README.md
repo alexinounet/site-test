@@ -1,5 +1,7 @@
 # Où part mon argent ?
 
+**[Ouvrir l'application](https://alexinounet.github.io/site-test/)**
+
 Déposez le relevé CSV de votre banque : l'application montre vos dépenses par poste, vos abonnements, les paiements suspects et le solde prévu en fin de mois.
 
 **Tout se passe dans votre navigateur.** Il n'y a ni serveur, ni compte, ni mesure d'audience. La version compilée embarque une politique de sécurité (`connect-src 'none'`) qui interdit à la page toute requête réseau : même un bug ne pourrait pas envoyer vos données.
