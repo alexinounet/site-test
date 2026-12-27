@@ -71,3 +71,5 @@ Toute la logique est dans `src/lib`, sans dépendance à React, et testée à c�
 ## Mettre en ligne
 
 `npm run build` produit un site statique dans `dist/`, aux chemins relatifs : il fonctionne chez n'importe quel hébergeur statique, à la racine ou dans un sous-dossier. Vercel et Netlify reconnaissent Vite sans configuration.
+
+Le workflow `.github/workflows/pages.yml` teste, compile et publie le site sur GitHub Pages à chaque push, une fois le dépôt public et la source « GitHub Actions » choisie dans Settings → Pages.
